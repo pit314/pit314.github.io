@@ -1,0 +1,79 @@
+<svg class="scheme line-2" viewBox="0 0 960 430" role="img" aria-labelledby="dm3-t dm3-d">
+  <title id="dm3-t">Robot control via neural decoding</title>
+  <desc id="dm3-d">A closed loop: a Boston Dynamics Spot robot follows a line; image processing detects the track; the result is encoded into neural stimulation for a biological or spiking neural network; its activity is recorded, decoded and classified into a driving command, which steers the robot.</desc>
+  <defs>
+    <marker id="dm3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 9 5 1 9" class="sch-ink" stroke-width="1.6"/></marker>
+  </defs>
+
+  <!-- tiles -->
+  <rect class="sch-panel" x="10" y="10" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="260" y="10" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="510" y="10" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="760" y="10" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="760" y="240" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="510" y="240" width="190" height="120" rx="16"/>
+  <rect class="sch-panel" x="260" y="240" width="190" height="120" rx="16"/>
+
+  <!-- flow -->
+  <g class="sch-ink" stroke-width="2" marker-end="url(#dm3-a)">
+    <path d="M206 70h46"/><path d="M456 70h46"/><path d="M706 70h46"/>
+    <path d="M855 186v46"/>
+    <path d="M754 300h-46"/><path d="M504 300h-46"/>
+    <path d="M254 300H105V190"/>
+  </g>
+
+  <!-- 1 robot: a four-legged robot with a head camera and its field of view -->
+  <path class="sch-acc-soft" d="M150 56 192 30v62z"/>
+  <path class="sch-ink" d="M40 112h130" opacity=".35"/>
+  <path class="sch-ink" d="M62 74l-10 18 8 20M78 74l8 18-8 20M116 74l-8 18 8 20M132 74l10 18-6 20" stroke-width="3"/>
+  <rect class="sch-ink sch-paper" x="54" y="50" width="88" height="28" rx="10"/>
+  <path class="sch-ink" d="M70 64h40" stroke-width="1.6" opacity=".5"/>
+  <rect class="sch-ink sch-paper" x="132" y="40" width="26" height="24" rx="7"/>
+  <circle class="sch-ink sch-acc-fill" cx="149" cy="52" r="5" stroke-width="1.6"/>
+  <text class="sch-t" x="105" y="158" text-anchor="middle">Spot robot</text>
+  <text class="sch-s" x="105" y="177" text-anchor="middle">follows the line</text>
+
+  <!-- 2 image processing: camera frame with the detected track -->
+  <rect class="sch-ink sch-paper" x="310" y="24" width="90" height="90" rx="10"/>
+  <path class="sch-grid" d="M332 24v90M355 24v90M378 24v90M310 46h90M310 69h90M310 92h90"/>
+  <path class="sch-ink" d="M326 114c0-40 22-70 74-74" stroke-width="7" stroke-linecap="butt"/>
+  <g class="sch-acc-fill"><circle cx="330" cy="98" r="3.6"/><circle cx="340" cy="74" r="3.6"/><circle cx="358" cy="56" r="3.6"/><circle cx="382" cy="44" r="3.6"/></g>
+  <text class="sch-t" x="355" y="158" text-anchor="middle">Image processing</text>
+  <text class="sch-s" x="355" y="177" text-anchor="middle">detects the track</text>
+
+  <!-- 3 neural encoding: spike train -->
+  <path class="sch-acc" fill="none" stroke-width="2.6" stroke-linejoin="round" d="M534 100h22l8-66 8 66h10l8-66 8 66h10l8-66 8 66h10l8-66 8 66h22"/>
+  <text class="sch-t" x="605" y="158" text-anchor="middle">Neural encoding</text>
+  <text class="sch-s" x="605" y="177" text-anchor="middle">stimulation patterns</text>
+
+  <!-- 4 biological / spiking neural network on an electrode array -->
+  <rect class="sch-ink sch-paper" x="810" y="24" width="90" height="90" rx="10"/>
+  <g class="sch-dots"><circle cx="822" cy="36" r="2"/><circle cx="840" cy="36" r="2"/><circle cx="858" cy="36" r="2"/><circle cx="876" cy="36" r="2"/><circle cx="888" cy="36" r="2"/><circle cx="822" cy="102" r="2"/><circle cx="840" cy="102" r="2"/><circle cx="858" cy="102" r="2"/><circle cx="876" cy="102" r="2"/><circle cx="888" cy="102" r="2"/><circle cx="822" cy="60" r="2"/><circle cx="822" cy="80" r="2"/><circle cx="888" cy="60" r="2"/><circle cx="888" cy="80" r="2"/></g>
+  <circle class="sch-acc-soft" cx="855" cy="69" r="27"/>
+  <path class="sch-ink" d="M842 58l13 8 12-10M855 66v14M842 82l13-2 12 4M836 52l6 6M873 52l-6 4M836 88l6-6M873 90l-6-6" stroke-width="1.6"/>
+  <g class="sch-acc-fill sch-node"><circle cx="842" cy="58" r="4"/><circle cx="867" cy="56" r="4"/><circle cx="842" cy="82" r="4"/><circle cx="867" cy="84" r="4"/></g>
+  <text class="sch-t" x="855" y="158" text-anchor="middle">Biological / spiking</text>
+  <text class="sch-t" x="855" y="177" text-anchor="middle">neural network</text>
+
+  <!-- 5 activity recording -->
+  <path class="sch-ink" fill="none" stroke-width="1.8" stroke-linejoin="round" d="M782 288h10l5 12 6-28 6 34 6-22 5 14 6-30 6 36 6-20 5 12 6-26 6 30 6-14 5 8h12"/>
+  <g class="sch-dots"><circle cx="790" cy="332" r="3"/><circle cx="830" cy="332" r="3"/><circle cx="870" cy="332" r="3"/><circle cx="910" cy="332" r="3"/><circle cx="810" cy="346" r="3"/><circle cx="850" cy="346" r="3"/><circle cx="890" cy="346" r="3"/></g>
+  <g class="sch-acc-fill"><circle cx="810" cy="332" r="3.4"/><circle cx="890" cy="332" r="3.4"/><circle cx="830" cy="346" r="3.4"/></g>
+  <text class="sch-t" x="855" y="388" text-anchor="middle">Activity recording</text>
+
+  <!-- 6 decoding and classification -->
+  <rect class="sch-ink sch-paper" x="555" y="254" width="100" height="72" rx="8"/>
+  <path class="sch-ink" d="M605 326v12M585 340h40"/>
+  <path class="sch-ink" d="M590 316l44-52" stroke-width="1.6"/>
+  <g class="sch-acc-fill"><circle cx="574" cy="272" r="3.6"/><circle cx="590" cy="268" r="3.6"/><circle cx="580" cy="288" r="3.6"/><circle cx="568" cy="304" r="3.6"/></g>
+  <g class="sch-dots"><circle cx="642" cy="282" r="3.6"/><circle cx="626" cy="300" r="3.6"/><circle cx="642" cy="308" r="3.6"/><circle cx="614" cy="314" r="3.6"/></g>
+  <text class="sch-t" x="605" y="388" text-anchor="middle">Decoding and</text>
+  <text class="sch-t" x="605" y="407" text-anchor="middle">classification</text>
+
+  <!-- 7 driving command -->
+  <rect class="sch-ink sch-paper" x="310" y="254" width="90" height="90" rx="10"/>
+  <path class="sch-road" d="M330 254v90M310 300h90"/>
+  <path class="sch-acc" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M334 330v-26a8 8 0 0 1 8-8h40M374 286l12 10-12 10"/>
+  <path class="sch-ink sch-paper" d="M334 318l-7 16 7-4 7 4z" stroke-width="1.6"/>
+  <text class="sch-t" x="355" y="388" text-anchor="middle">Driving command</text>
+</svg>

@@ -1,0 +1,16 @@
+# Build output (GitHub Actions builds the site itself)
+_site/
+__pycache__/
+
+# macOS
+.DS_Store
+
+# Local design tools and their working files
+.claude/
+.agents/
+.impeccable/
+skills-lock.json
+PRODUCT.md
+
+# Private documents: never publish
+*.pdf

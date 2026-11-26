@@ -1,0 +1,38 @@
+<section class="page pubs-intro" id="overview" aria-labelledby="pubs-h">
+  <h1 id="pubs-h">Publications</h1>
+  <p class="lede">{{n_pubs}} entries from {{first_year}} to {{last_year}}: journal articles, conference papers, book chapters, datasets, a patent, and the PhD thesis. Every entry links to its DOI and comes with its BibTeX.</p>
+  <p class="buttons">
+    <a class="btn btn-primary" href="#library">Browse all entries</a>
+    <a class="btn" href="../publications.bib" download>Download BibTeX</a>
+    {{cv_button}}
+  </p>
+  <ul class="stats stats-4">{{overview}}</ul>
+</section>
+
+<section class="page section" id="library" aria-labelledby="lib-h">
+  <h2 id="lib-h">Publication library <span class="count-pill" id="count">{{n_pubs}}</span> <a class="anchor" href="#library" aria-label="Link to this section">#</a></h2>
+
+  <form class="filters" role="search" aria-label="Filter publications" onsubmit="return false">
+    <label class="field">
+      <span>Direction</span>
+      <select id="f-dir"><option value="">All directions</option>{{dir_options}}</select>
+    </label>
+    <label class="field">
+      <span>Type</span>
+      <select id="f-kind"><option value="">All types</option>{{kind_options}}</select>
+    </label>
+    <label class="field">
+      <span>Year</span>
+      <select id="f-year"><option value="">All years</option>{{year_options}}</select>
+    </label>
+    <label class="field field-grow">
+      <span>Search</span>
+      <input type="search" id="f-q" placeholder="Title, author, venue, or DOI" autocomplete="off">
+    </label>
+    <button type="button" class="reset" id="f-reset" hidden>Reset filters</button>
+  </form>
+  <label class="check"><input type="checkbox" id="f-award"> Award mentions only</label>
+
+  <ol class="library" id="library-list">{{items}}</ol>
+  <p class="empty" id="empty" hidden>No entries match these filters.</p>
+</section>

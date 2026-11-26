@@ -1,0 +1,29 @@
+{
+  "_comment": "Which research direction each publication belongs to. 'rules' match words in the title (case-insensitive); 'overrides' pin a BibTeX key to a direction and win over the rules. Anything unmatched is listed under 'Other work'.",
+
+  "rules": {
+    "sbi": [
+      "synthetic biological intelligence",
+      "biological neural network",
+      "bio-digital"
+    ],
+    "mc": [
+      "molecular",
+      "iobnt",
+      "bio-nano",
+      "dna",
+      "microfluidic",
+      "nanonetwork",
+      "plaque",
+      "olfactory",
+      "exhaled breath",
+      "dmppic",
+      "openfoam"
+    ]
+  },
+
+  "overrides": {
+    "hofmann2026phd": "mc",
+    "hofmann2024biologically": "mc"
+  }
+}

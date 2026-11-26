@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<script>
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (t) document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="preload" href="{{prefix}}static/fonts/atkinson-hyperlegible-next-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{prefix}}static/css/site.css?v={{ver}}">
+<link rel="icon" href="{{prefix}}static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{prefix}}static/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{prefix}}static/apple-touch-icon.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="{{prefix}}./">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" class="bm-bg"/><path class="bm-ink" d="M8.5 23.5V8.5h4.25a4 4 0 0 1 0 8H8.5M18.5 8.5v15M24.5 8.5v15M18.5 16h6"/></svg>
+      {{name}}
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="{{prefix}}./"{{home_current}}>About</a>
+      <a href="{{prefix}}publications/"{{pubs_current}}>Publications</a>
+      {{cv_nav}}
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch between light and dark mode">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+    </nav>
+  </div>
+  {{subnav}}
+</header>
+<main id="main">
+{{body}}
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <p>© {{year}} {{name}}</p>
+    <p>Publication data of {{updated}}</p>
+    <p><a href="{{prefix}}legal/">Legal notice and privacy</a></p>
+  </div>
+</footer>
+<script src="{{prefix}}static/js/site.js?v={{ver}}" defer></script>
+</body>
+</html>

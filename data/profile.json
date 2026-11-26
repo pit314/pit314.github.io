@@ -1,0 +1,426 @@
+{
+  "_comment": "Everything about you that is not in publications.bib. Fields set to null render as clearly marked placeholders until you fill them in.",
+  "name": "Pit Hofmann",
+  "owner_bib_name": "Pit Hofmann",
+  "position": "Research Group Leader",
+  "affiliation": "TUD Dresden University of Technology, Germany",
+  "statement": "In his research, Pit Hofmann studies alternative (biological) approaches to communication and computing, and how to connect them reliably and securely to digital systems.",
+  "bio": "Pit Hofmann leads a research group at the Deutsche Telekom Chair of Communication Networks at TUD Dresden University of Technology, Germany. He is also an area manager for the communication & computing area of the Cluster of Excellence Centre for Tactile Internet with Human-in-the-Loop (CeTI), Dresden, Germany. His research covers molecular communication, where molecules and nanoparticles, rather than electromagnetic waves, serve as information carriers, and synthetic biological intelligence, where living neurons perform computation on top of a multi-electrode array.\n\nPit Hofmann obtained his PhD in electrical engineering and his diploma from TUD Dresden University of Technology, Germany, in February 2026 and October 2021, respectively. During his PhD, he was a visiting researcher at Yonsei University in Seoul, South Korea, and at Cortical Labs in Melbourne, Australia.\n\nBesides research, Pit Hofmann co-founded the startup Ecologic-Computing GmbH, where he was CTO from 2023 and has been CEO since 2026.",
+  "roles": [
+    {
+      "title": "Research Group Leader",
+      "where": "Deutsche Telekom Chair of Communication Networks, TUD Dresden University of Technology, Germany",
+      "detail": "Since January 2026"
+    },
+    {
+      "title": "Area Manager",
+      "where": "Centre for Tactile Internet with Human-in-the-Loop (CeTI), Dresden, Germany",
+      "detail": "Since January 2026"
+    },
+    {
+      "title": "Chief Executive Officer",
+      "where": "Ecologic-Computing GmbH, Dresden, Germany",
+      "detail": "Founding member, CEO since January 2026"
+    }
+  ],
+  "email": "pit.hofmann@tu-dresden.de",
+  "address": "Dresden University of Technology\nFaculty of Electrical and Computer Engineering\nInstitute of Communication Technology\nDeutsche Telekom Chair of Communication Networks\n01062 Dresden",
+  "cv_pdf": null,
+  "portrait": "static/img/portrait.webp",
+  "links": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-5933-6017",
+      "display": "0000-0001-5933-6017"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=3HvJWDoAAAAJ",
+      "display": "scholar.google.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/pit314",
+      "display": "pit314"
+    },
+    {
+      "label": "CeTI",
+      "url": "https://ceti.one/pit-hofmann/",
+      "display": "ceti.one"
+    },
+    {
+      "label": "Deutsche Telekom Chair of Communication Networks",
+      "url": "https://cn.ifn.et.tu-dresden.de/team-member/pit-hofmann/",
+      "display": "cn.ifn.et.tu-dresden.de"
+    },
+    {
+      "label": "Ecologic-Computing",
+      "url": "https://ecologic-computing.com",
+      "display": "ecologic-computing.com"
+    },
+    {
+      "label": "LinkedIn",
+      "url": null
+    }
+  ],
+  "directions": [
+    {
+      "id": "mc",
+      "number": 1,
+      "title": "Molecular communication",
+      "summary": "How molecules can carry information. Channel models and estimation, coding, and receivers built on neural networks, tested on testbeds from macroscale to microfluidic, color-based and DNA-based setups, with medical applications such as detecting arterial plaque and analysing exhaled breath.",
+      "selected": [
+        "gomez2026communicating",
+        "bhattacharjee2025exhaled",
+        "zheng2025anis",
+        "hofmann2024openfoam",
+        "hofmann2024biologically",
+        "hofmann2023dna-storage",
+        "hofmann2023coding"
+      ]
+    },
+    {
+      "id": "sbi",
+      "number": 2,
+      "title": "Synthetic biological intelligence",
+      "summary": "Living neurons as part of a computing loop. System-level abstractions for synthetic biological intelligence, encoding strategies for closed-loop classification with biological neural networks, and interfaces between biology and digital systems.",
+      "selected": [
+        "schottlender2026synthetic",
+        "schottlender2026encoding"
+      ]
+    }
+  ],
+  "map": {
+    "_comment": "The research map at the top of the home page. Each line lists stations in order. A paper station is {\"key\": <BibTeX key>, \"label\": <short name>}. A demonstrator station is {\"type\": \"demo\", \"label\": <short name>, \"year\": 2025, \"title\": <full name, optional>, \"url\": <link, optional>, \"award\": <e.g. 'Best Demo Award', optional>}. 'branch_from' names the BibTeX key on line 1 where line 2 splits off. The key under the map lists only the marker types in use.",
+    "lines": [
+      {
+        "direction": "mc",
+        "stations": [
+          {
+            "key": "hofmann2022mc",
+            "label": "MC NFV"
+          },
+          {
+            "key": "hofmann2022testbed-based",
+            "label": "Testbed receiver"
+          },
+          {
+            "type": "demo",
+            "id": "demo-macroscale",
+            "label": "Air-based testbed",
+            "year": 2022,
+            "title": "Air-based macroscale molecular communication (demonstrator)",
+            "url": "#demo-macroscale"
+          },
+          {
+            "key": "hofmann2023coding",
+            "label": "Coding survey"
+          },
+          {
+            "key": "torresgomez2023explainability",
+            "label": "Explainable symbol detection"
+          },
+          {
+            "key": "hofmann2024openfoam",
+            "label": "OpenFOAM simulation"
+          },
+          {
+            "key": "hofmann2024molecular",
+            "label": "Arterial plaque detection"
+          },
+          {
+            "key": "hofmann2024biologically",
+            "label": "Bio-cyber interface"
+          },
+          {
+            "key": "bhattacharjee2025exhaled",
+            "label": "Exhaled\nbreath"
+          },
+          {
+            "key": "zheng2025anis",
+            "label": "ANIS filter"
+          },
+          {
+            "key": "hofmann2026phd",
+            "label": "PhD thesis"
+          },
+          {
+            "key": "gomez2026communicating",
+            "label": "Neural networks in IoBNT"
+          },
+          {
+            "type": "demo",
+            "id": "demo-microfluidic",
+            "label": "Microfluidic testbed",
+            "year": 2026,
+            "title": "Microfluidic molecular communication (demonstrator)",
+            "url": "#demo-microfluidic"
+          }
+        ]
+      },
+      {
+        "direction": "sbi",
+        "branch_from": "hofmann2024biologically",
+        "stations": [
+          {
+            "key": "schottlender2026synthetic",
+            "label": "SBI survey"
+          },
+          {
+            "key": "schottlender2026encoding",
+            "label": "Closed-loop encoding"
+          },
+          {
+            "type": "demo",
+            "id": "demo-robot",
+            "label": "Robot control",
+            "year": 2026,
+            "title": "Robot control via neural decoding (demonstrator)",
+            "url": "#demo-robot"
+          }
+        ]
+      }
+    ]
+  },
+  "education": [
+    {
+      "when": "2026",
+      "title": "Dr.-Ing. in Electrical Engineering, summa cum laude",
+      "where": "TUD Dresden University of Technology, Germany",
+      "detail": "Communication engineering and communication networks. Supervisor: Prof. Dr.-Ing. Dr. h.c. Frank H. P. Fitzek"
+    },
+    {
+      "when": "2021",
+      "title": "Dipl.-Ing. in Civil Engineering",
+      "where": "TUD Dresden University of Technology, Germany",
+      "detail": "Specialization in hydraulic engineering. Supervisor: Prof. Dr.-Ing. Jürgen Stamm"
+    }
+  ],
+  "teaching": {
+    "_comment": "'when' is optional; add years where you have them, e.g. \"2022 – today\".",
+    "courses": [
+      {
+        "when": "",
+        "title": "Communication Networks III",
+        "level": "advanced course",
+        "where": "TUD Dresden University of Technology",
+        "detail": "Co-lecturer."
+      },
+      {
+        "when": "",
+        "title": "Communication Networks I",
+        "level": "advanced course",
+        "where": "TUD Dresden University of Technology",
+        "detail": "Teaching assistant."
+      },
+      {
+        "when": "",
+        "title": "Statistics I and II",
+        "level": "basic courses",
+        "where": "TUD Dresden University of Technology",
+        "detail": "Teaching assistant."
+      }
+    ],
+    "supervision": [
+      {
+        "title": "6 doctoral researchers",
+        "detail": "In several projects"
+      },
+      {
+        "title": "5+ theses and student project works",
+        "detail": ""
+      }
+    ]
+  },
+  "extra_recognition": [
+    {
+      "title": "Software Campus",
+      "detail": "Participant in the Software Campus leadership programme for IT researchers."
+    },
+    {
+      "title": "Lehrstrategie-Board, Studium 3.0",
+      "detail": "Former member of the teaching strategy board of TUD Dresden University of Technology."
+    }
+  ],
+  "affiliation_links": [
+    {
+      "label": "TUD",
+      "url": "https://cn.ifn.et.tu-dresden.de"
+    },
+    {
+      "label": "CeTI",
+      "url": "https://ceti.one"
+    }
+  ],
+  "intro_roles": [
+    {
+      "title": "Research Group Leader",
+      "rest": "at Deutsche Telekom Chair of Communication Networks, TUD Dresden University of Technology, Germany"
+    },
+    {
+      "title": "Area Manager",
+      "rest": "at Centre for Tactile Internet with Human-in-the-Loop (CeTI), Dresden, Germany"
+    }
+  ],
+  "academic_career": [
+    {
+      "when": "2026 – today",
+      "title": "Research Group Leader",
+      "where": "Deutsche Telekom Chair of Communication Networks, TUD Dresden University of Technology, Germany",
+      "place": "dresden"
+    },
+    {
+      "when": "2026 – today",
+      "title": "Area Manager",
+      "where": "Centre for Tactile Internet with Human-in-the-Loop (CeTI), Dresden, Germany",
+      "place": "dresden"
+    },
+    {
+      "when": "2021 – 2025",
+      "title": "Junior Research Fellow",
+      "where": "Deutsche Telekom Chair of Communication Networks, TUD Dresden University of Technology, Germany",
+      "place": "dresden"
+    },
+    {
+      "when": "2024 – 2025",
+      "title": "Visiting Junior Research Fellow",
+      "where": "Cortical Labs, Melbourne, Australia",
+      "detail": "DishBrain Intelligence, October 2024 to January 2025",
+      "place": "melbourne"
+    },
+    {
+      "when": "2024",
+      "title": "Visiting Junior Research Fellow",
+      "where": "University of Warwick, Coventry, United Kingdom",
+      "detail": "Biophysical Communication Engineering Lab, April to May 2024",
+      "place": "coventry"
+    },
+    {
+      "when": "2023",
+      "title": "Visiting Junior Research Fellow",
+      "where": "Yonsei University, Seoul, South Korea",
+      "detail": "Intelligence Networking Laboratory, June to July 2023",
+      "place": "seoul"
+    }
+  ],
+  "industry_career": [
+    {
+      "when": "2026 – today",
+      "title": "Chief Executive Officer",
+      "where": "Ecologic-Computing GmbH, Dresden, Germany",
+      "detail": "Startup, founding member"
+    },
+    {
+      "when": "2023 – 2025",
+      "title": "Chief Technology Officer",
+      "where": "Ecologic-Computing GmbH, Dresden, Germany",
+      "detail": "Startup, founding member"
+    }
+  ],
+  "places": {
+    "dresden": {
+      "city": "Dresden",
+      "country": "Germany",
+      "iso": "DEU",
+      "lat": 51.05,
+      "lon": 13.74,
+      "when": "2016 – today",
+      "home": true
+    },
+    "seoul": {
+      "city": "Seoul",
+      "country": "South Korea",
+      "iso": "KOR",
+      "lat": 37.57,
+      "lon": 126.98,
+      "when": "2023"
+    },
+    "coventry": {
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "iso": "GBR",
+      "lat": 52.41,
+      "lon": -1.51,
+      "when": "2024"
+    },
+    "melbourne": {
+      "city": "Melbourne",
+      "country": "Australia",
+      "iso": "AUS",
+      "lat": -37.81,
+      "lon": 144.96,
+      "when": "2024 – 2025"
+    }
+  },
+  "demonstrators": [
+    {
+      "id": "macroscale",
+      "direction": "mc",
+      "title": "Air-based macroscale molecular communication",
+      "scheme": "demo-macroscale",
+      "summary": "A transmitter releases molecules propulsively into the air, where they propagate, governed by advection and diffusion, to a receiver where a sensor measures the concentration over time. The receiver decides on each symbol from this concentration signal.",
+      "related": [
+        "hofmann2022testbed-based",
+        "hofmann2023comparative",
+        "hofmann2024dataset1"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "microfluidic",
+      "direction": "mc",
+      "title": "Microfluidic molecular communication",
+      "scheme": "demo-microfluidic",
+      "summary": "Syringe pumps, driven by an ESP32 controller, inject yellow and blue dye pulses into a water carrier. A microfluidic chip and thin PTFE tubing carry the pulses to an optical receiver, where an LED and a spectral sensor turn the received light into symbols.",
+      "related": [
+        "zhou2026quadrature"
+      ],
+      "year": 2026
+    },
+    {
+      "id": "robot",
+      "direction": "sbi",
+      "title": "Robot control via neural decoding",
+      "scheme": "demo-robot",
+      "summary": "The Boston Dynamics Spot is trained to follow a line. Thus, the system processes camera images to detect the track and encodes it as stimulation for a biological (spiking) neural network. Its recorded activity is decoded and classified into commands that run the robot.",
+      "related": [
+        "schottlender2026encoding"
+      ],
+      "year": 2026
+    }
+  ],
+  "projects": [
+    {
+      "funder": "BMFTR StartUpConnect",
+      "role": "Project lead",
+      "title": "PoShCodes: Specialised Post-Shannon Codes for Highly Efficient Goal-Oriented Communication",
+      "where": "Ecologic-Computing GmbH",
+      "period": "July 2024 to December 2026",
+      "summary": "The project develops identification-theoretic algorithms and protocols that reduce the amount of data a communication system must transmit, and it transfers these principles toward hardware implementations. Pit Hofmann led the writing and administration of the proposal and now leads the project."
+    },
+    {
+      "funder": "BMFTR Software Campus",
+      "role": "Project lead",
+      "title": "Molekulare mikrofluidische Kommunikationssysteme (MoMiKoSy)",
+      "where": "TUD Dresden University of Technology",
+      "period": "February 2025 to July 2026",
+      "summary": "The project builds a prototype platform for molecular communication based on microfluidics, as a step toward the Internet of Bio-Nano Things. It develops microfluidic chips as the core components, tests their function in simulations, and validates the 3D-printed structures on a testbed, laying a foundation for future biomedical applications. Pit Hofmann led the writing and administration of the proposal and now leads the project."
+    },
+    {
+      "funder": "BMFTR",
+      "role": "Project lead",
+      "title": "Internet of Bio-Nano Things (IoBNT)",
+      "where": "TUD Dresden University of Technology",
+      "period": "January 2024 to December 2026",
+      "summary": "The project develops a communication system that links nanodevices in the human body with external gateways and computing systems, for personalised medicine and industrial processes at the micro- and nanoscale level. It combines molecular, ultrasound, and radio-frequency communication toward end-to-end links in future beyond-6G networks, and develops new transmission, sensing, estimation, and detection methods through modelling, simulation and experiments. The project is coordinated by TU Berlin. Pit Hofmann wrote and administered the proposal for the Dresden part and now leads it."
+    },
+    {
+      "funder": "DFG SPP HoD-MoCS",
+      "role": "Project lead",
+      "title": "COMM:BACT and a microfluidic project in the priority programme HoD-MoCS",
+      "where": "TUD Dresden University of Technology",
+      "period": "January 2027 to December 2029",
+      "summary": "Within the DFG priority programme HoD-MoCS, two projects were granted: COMM:BACT and a second project on microfluidic molecular communication. Pit Hofmann led the writing and administration of the proposals and will lead both projects."
+    }
+  ]
+}

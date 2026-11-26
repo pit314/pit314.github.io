@@ -1,0 +1,55 @@
+<svg class="scheme line-1" viewBox="0 0 960 390" role="img" aria-labelledby="dm1-t dm1-d">
+  <title id="dm1-t">Air-based macroscale molecular communication</title>
+  <desc id="dm1-d">A transmitter releases molecules propulsively into the air. They propagate by advection and diffusion across the air channel to a receiver, where a sensor measures the concentration. The received concentration rises sharply, then decays with a long tail; a threshold decides which symbol was sent.</desc>
+
+  <!-- panels -->
+  <rect class="sch-panel" x="10" y="10" width="250" height="250" rx="16"/>
+  <rect class="sch-panel" x="700" y="10" width="250" height="250" rx="16"/>
+  <rect class="sch-panel" x="10" y="275" width="940" height="105" rx="16"/>
+
+  <!-- transmitter: housing with a reservoir and a nozzle -->
+  <rect class="sch-ink sch-paper" x="60" y="44" width="150" height="150" rx="24"/>
+  <rect class="sch-ink sch-soft-bg" x="102" y="72" width="66" height="98" rx="12"/>
+  <path class="sch-ink sch-paper" d="M115 100a20 20 0 0 1 40 0v56a6 6 0 0 1-6 6h-28a6 6 0 0 1-6-6z"/>
+  <path class="sch-acc-fill" d="M117 122h36v34a4 4 0 0 1-4 4h-28a4 4 0 0 1-4-4z" opacity=".55"/>
+  <path class="sch-ink" d="M135 84v62"/>
+  <path class="sch-ink" d="M210 66h14v14h-14"/>
+
+  <!-- air channel: molecules drifting and spreading -->
+  <g class="sch-acc" fill="none" stroke-width="1.6" opacity=".55">
+    <path d="M226 73C330 60 420 70 520 98S690 138 760 136"/>
+    <path d="M226 73C330 78 430 96 530 124S690 152 760 148"/>
+    <path d="M226 73C320 96 420 126 520 150S690 164 760 160"/>
+    <path d="M226 73C320 44 420 44 520 72S690 122 760 124"/>
+  </g>
+  <g class="sch-acc-fill">
+    <circle cx="262" cy="70" r="3.2"/><circle cx="280" cy="80" r="3.2"/><circle cx="300" cy="64" r="3.2"/>
+    <circle cx="330" cy="88" r="3.2"/><circle cx="352" cy="62" r="3.2"/><circle cx="376" cy="104" r="3.2"/>
+    <circle cx="402" cy="78" r="3.2"/><circle cx="430" cy="118" r="3.2"/><circle cx="452" cy="70" r="3.2"/>
+    <circle cx="480" cy="98" r="3.2"/><circle cx="506" cy="140" r="3.2"/><circle cx="530" cy="86" r="3.2"/>
+    <circle cx="556" cy="120" r="3.2"/><circle cx="584" cy="150" r="3.2"/><circle cx="610" cy="104" r="3.2"/>
+    <circle cx="640" cy="132" r="3.2"/><circle cx="668" cy="118" r="3.2"/><circle cx="690" cy="152" r="3.2"/>
+  </g>
+  <text class="sch-t" x="480" y="222" text-anchor="middle">Air channel</text>
+  <text class="sch-s" x="480" y="241" text-anchor="middle">advection and diffusion</text>
+
+  <!-- receiver: housing with two gas sensors -->
+  <rect class="sch-ink sch-paper" x="755" y="100" width="140" height="92" rx="20"/>
+  <circle class="sch-ink sch-acc-fill" cx="800" cy="100" r="9"/>
+  <circle class="sch-ink sch-acc-fill" cx="830" cy="100" r="9"/>
+  <path class="sch-ink" d="M780 150h90M780 166h60" opacity=".5"/>
+
+  <text class="sch-t" x="135" y="222" text-anchor="middle">Transmitter</text>
+  <text class="sch-s" x="135" y="241" text-anchor="middle">releases molecules propulsively</text>
+  <text class="sch-t" x="825" y="222" text-anchor="middle">Receiver</text>
+  <text class="sch-s" x="825" y="241" text-anchor="middle">a sensor measures the concentration</text>
+
+  <!-- received signal -->
+  <path class="sch-ink" d="M70 365V288M70 365H900" stroke-width="1.6"/>
+  <path class="sch-thr" d="M70 334H900"/>
+  <path class="sch-acc" fill="none" stroke-width="3" d="M70 362C120 362 140 300 170 296C200 292 220 330 300 348S600 361 900 362"/>
+  <text class="sch-s" x="58" y="328" text-anchor="middle" transform="rotate(-90 58 328)">concentration</text>
+  <text class="sch-s" x="900" y="352" text-anchor="end">time</text>
+  <text class="sch-s sch-thr-t" x="900" y="326" text-anchor="end">detection threshold</text>
+  <text class="sch-t" x="480" y="306" text-anchor="middle">Received signal</text>
+</svg>

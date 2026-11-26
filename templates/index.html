@@ -1,0 +1,113 @@
+<section class="intro page" aria-labelledby="name">
+  <div class="intro-id">
+    {{portrait}}
+    <div>
+      <p class="affil">{{affiliation_links}}</p>
+      <h1 id="name">{{name}}</h1>
+      {{intro_roles}}
+    </div>
+  </div>
+  <div class="intro-side">
+    <blockquote class="statement">{{statement}}</blockquote>
+    <p class="buttons">
+      <a class="btn btn-primary" href="publications/">Publications</a>
+      {{cv_button}}
+      <a class="btn" href="#contact">Contact</a>
+    </p>
+  </div>
+</section>
+
+<section class="page map-wrap" id="roadmap" aria-labelledby="roadmap-h">
+  <h2 id="roadmap-h" class="map-h">Research Roadmap <a class="anchor" href="#roadmap" aria-label="Link to this section">#</a></h2>
+  <div class="map-scroll">{{map}}</div>
+  {{map_key}}
+  <ul class="legend">{{legend}}</ul>
+</section>
+
+<section class="page">
+  <ul class="stats">{{stats}}</ul>
+</section>
+
+<section class="page about" id="about" aria-labelledby="about-h">
+  <div class="about-main">
+    <h2 id="about-h" class="sr-only">About me</h2>
+    {{bio}}
+  </div>
+  <aside class="about-side">
+    <h3>Current roles</h3>
+    <ul class="roles">{{roles}}</ul>
+  </aside>
+</section>
+
+<section class="page section" id="research" aria-labelledby="research-h">
+  <h2 id="research-h">Research <a class="anchor" href="#research" aria-label="Link to this section">#</a></h2>
+  <p class="lede">{{n_dirs}} research directions, each drawn as one line of the map above, with the papers that best show what it is about. Journal articles come first. The complete list is on the <a href="publications/">publications page</a>.</p>
+  {{research}}
+</section>
+
+<section class="page section" id="career" aria-labelledby="career-h">
+  <div class="section-head">
+    <h2 id="career-h">Career and education <a class="anchor" href="#career" aria-label="Link to this section">#</a></h2>
+    <p class="buttons">{{cv_button_small}}</p>
+  </div>
+  <figure class="world-wrap">
+    <div class="world-scroll">{{world_map}}</div>
+    <figcaption>Academic stations: TUD (Dresden University of Technology), Germany, and research stays in Seoul, South Korea; Coventry, UK; and Melbourne, Australia.</figcaption>
+  </figure>
+  <div class="cv-grid">
+    <div>
+      <h3 class="cv-h">Academic career</h3>
+      <ol class="cv-list">{{academic}}</ol>
+    </div>
+    <div>
+      <h3 class="cv-h">Education</h3>
+      <ol class="cv-list">{{education}}</ol>
+      <h3 class="cv-h cv-h-gap">Industry and startup</h3>
+      <ol class="cv-list">{{industry}}</ol>
+    </div>
+  </div>
+</section>
+
+<section class="page section" id="funding" aria-labelledby="funding-h">
+  <h2 id="funding-h">Funded projects <a class="anchor" href="#funding" aria-label="Link to this section">#</a></h2>
+  <div class="projects">{{projects}}</div>
+</section>
+
+<section class="page section" id="teaching" aria-labelledby="teaching-h">
+  <h2 id="teaching-h">Teaching and supervision <a class="anchor" href="#teaching" aria-label="Link to this section">#</a></h2>
+  <div class="cv-grid teach-grid">
+    <div>
+      <h3 class="cv-h">Courses</h3>
+      <ol class="cv-list">{{courses}}</ol>
+    </div>
+    <div>
+      <h3 class="cv-h">Supervision</h3>
+      <ul class="sup-list">{{supervision}}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="page section" id="recognition" aria-labelledby="recog-h">
+  <h2 id="recog-h">Recognition <a class="anchor" href="#recognition" aria-label="Link to this section">#</a></h2>
+  <ul class="recog">{{recognition}}</ul>
+</section>
+
+<section class="page section" id="demonstrators" aria-labelledby="demos-h">
+  <h2 id="demos-h">Demonstrators <a class="anchor" href="#demonstrators" aria-label="Link to this section">#</a></h2>
+  <p class="lede">Three working setups that take the research from paper to bench: two molecular communication testbeds and a closed loop between living neurons and a robot.</p>
+  {{demos}}
+</section>
+
+<section class="page section" id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h">Contact <a class="anchor" href="#contact" aria-label="Link to this section">#</a></h2>
+  <div class="contact">
+    <div>
+      {{contact_email}}
+      {{address}}
+    </div>
+    <div>
+      <p class="field-label elsewhere-h">Elsewhere</p>
+      <ul class="elsewhere">{{links}}</ul>
+    </div>
+  </div>
+</section>

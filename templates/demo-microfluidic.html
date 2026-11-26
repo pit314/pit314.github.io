@@ -1,0 +1,85 @@
+<svg class="scheme line-1" viewBox="0 0 960 390" role="img" aria-labelledby="dm2-t dm2-d">
+  <title id="dm2-t">Microfluidic molecular communication</title>
+  <desc id="dm2-d">An ESP32 controller drives three syringe pumps: 1 mL of yellow dye, 1 mL of blue dye and 50 mL of water as the carrier. The flows meet in a microfluidic chip, and dye pulses travel in water through PTFE tubing with 0.5 mm inner diameter to an optical receiver, where an LED and an AS7341 spectral sensor turn the received light into symbols: the F2 channel sees the yellow dye, the F6 channel the blue dye. The controller also reads the receiver.</desc>
+  <defs>
+    <marker id="dm2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 9 5 1 9" class="sch-ink" stroke-width="1.6"/></marker>
+  </defs>
+
+  <!-- control links -->
+  <path class="sch-ctl" d="M135 86V112M260 104H860V128"/>
+
+  <!-- controller -->
+  <rect class="sch-panel" x="10" y="10" width="250" height="76" rx="16"/>
+  <rect class="sch-ink sch-paper" x="30" y="29" width="38" height="38" rx="7"/>
+  <rect class="sch-ink sch-acc-soft" x="39" y="38" width="20" height="20" rx="3"/>
+  <path class="sch-ink" d="M44 29v-6M54 29v-6M44 67v6M54 67v6M30 43h-6M30 53h-6M68 43h6M68 53h6" stroke-width="1.6"/>
+  <text class="sch-t" x="88" y="44">Controller</text>
+  <text class="sch-s" x="88" y="64">ESP32 · 3 pump channels</text>
+
+  <!-- symbol key -->
+  <rect class="sch-panel" x="300" y="10" width="650" height="76" rx="16"/>
+  <text class="sch-t" x="322" y="40">Received light → symbols</text>
+  <rect x="322" y="56" width="22" height="8" rx="4" class="dye-y"/>
+  <text class="sch-s" x="352" y="64">F2 channel sees the yellow dye</text>
+  <rect x="600" y="56" width="22" height="8" rx="4" class="dye-b"/>
+  <text class="sch-s" x="630" y="64">F6 channel sees the blue dye</text>
+
+  <!-- syringe pumps -->
+  <g>
+    <rect class="sch-panel" x="10" y="112" width="250" height="78" rx="16"/>
+    <path class="sch-ink" d="M26 151h14M26 141v20"/>
+    <rect class="sch-ink sch-paper" x="40" y="138" width="92" height="26" rx="4"/>
+    <rect x="62" y="143" width="64" height="16" rx="2" class="dye-y"/>
+    <path class="sch-ink" d="M132 147h8v8h-8"/>
+    <text class="sch-t" x="156" y="146">X · 1 mL</text>
+    <text class="sch-s" x="156" y="166">yellow dye</text>
+  </g>
+  <g>
+    <rect class="sch-panel" x="10" y="202" width="250" height="78" rx="16"/>
+    <path class="sch-ink" d="M26 241h14M26 231v20"/>
+    <rect class="sch-ink sch-paper" x="40" y="228" width="92" height="26" rx="4"/>
+    <rect x="62" y="233" width="64" height="16" rx="2" class="dye-b"/>
+    <path class="sch-ink" d="M132 237h8v8h-8"/>
+    <text class="sch-t" x="156" y="236">Y · 1 mL</text>
+    <text class="sch-s" x="156" y="256">blue dye</text>
+  </g>
+  <g>
+    <rect class="sch-panel" x="10" y="292" width="250" height="78" rx="16"/>
+    <path class="sch-ink" d="M26 331h14M26 321v20"/>
+    <rect class="sch-ink sch-paper" x="40" y="318" width="92" height="26" rx="4"/>
+    <rect x="62" y="323" width="64" height="16" rx="2" class="dye-w"/>
+    <path class="sch-ink" d="M132 327h8v8h-8"/>
+    <text class="sch-t" x="156" y="326">Z · 50 mL</text>
+    <text class="sch-s" x="156" y="346">water carrier</text>
+  </g>
+
+  <!-- feed lines into the chip -->
+  <path class="tube-y" d="M140 151H270C320 151 330 236 380 236"/>
+  <path class="tube-b" d="M140 241H380"/>
+  <path class="tube-w" d="M140 331H270C320 331 330 246 380 246"/>
+
+  <!-- microfluidic chip -->
+  <rect class="sch-panel" x="330" y="150" width="200" height="180" rx="16"/>
+  <rect class="sch-ink sch-paper" x="372" y="186" width="116" height="96" rx="14"/>
+  <path class="sch-acc" fill="none" stroke-width="4" stroke-linecap="round" d="M380 241h22c10 0 10-30 22-30s12 60 24 60 10-30 22-30h18"/>
+  <text class="sch-t" x="430" y="306" text-anchor="middle">Microfluidic chip</text>
+
+  <!-- tubing with dye pulses -->
+  <path class="sch-tube" d="M488 241H780"/>
+  <rect x="540" y="236" width="34" height="10" rx="5" class="dye-y"/>
+  <rect x="612" y="236" width="34" height="10" rx="5" class="dye-b"/>
+  <rect x="684" y="236" width="28" height="10" rx="5" class="dye-g"/>
+  <path class="sch-ink" d="M584 212h84" marker-end="url(#dm2-a)" stroke-width="1.6"/>
+  <text class="sch-s" x="626" y="200" text-anchor="middle">dye pulses in water</text>
+  <text class="sch-s" x="614" y="276" text-anchor="middle">PTFE tubing, 0.5 mm ID</text>
+
+  <!-- optical receiver -->
+  <rect class="sch-panel" x="740" y="128" width="210" height="242" rx="16"/>
+  <rect class="sch-ink sch-paper" x="800" y="148" width="90" height="140" rx="14"/>
+  <circle class="sch-ink dye-y" cx="845" cy="176" r="11"/>
+  <path class="sch-acc" d="M845 192v88" stroke-width="2" stroke-dasharray="3 5" fill="none"/>
+  <path class="sch-tube" d="M780 241H912"/>
+  <rect class="sch-ink sch-acc-soft" x="823" y="258" width="44" height="18" rx="4"/>
+  <text class="sch-t" x="845" y="320" text-anchor="middle">Optical receiver</text>
+  <text class="sch-s" x="845" y="340" text-anchor="middle">LED + AS7341 spectral sensor</text>
+</svg>
